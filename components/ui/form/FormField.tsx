@@ -52,9 +52,9 @@ export const FormField = React.memo(({
         value={value}
         onChange={onChange}
         className={cn(
-          "w-full bg-background border-border text-foreground focus:border-ring focus:ring-ring",
-          "placeholder:text-muted-foreground h-12 text-base transition-all duration-200",
-          "hover:border-ring/60 focus:ring-2 focus:ring-ring/20",
+          "w-full bg-white border-2 border-border text-foreground focus:border-primary focus:ring-primary",
+          "placeholder:text-muted-foreground h-12 text-base transition-all duration-200 shadow-sm",
+          "hover:border-primary/60 focus:ring-2 focus:ring-primary/20 hover:shadow-md",
           "disabled:opacity-50 disabled:cursor-not-allowed",
           error ? "border-red-500 focus:border-red-500 focus:ring-red-500" : "",
           className

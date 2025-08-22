@@ -96,14 +96,12 @@ export default function DonateSection() {
             </span>
           </h2>
           <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto">
-            Your donation supports our mission to deliver essential goods to families in need. All donations are
-            tax-deductible and help subsidize the distribution of donated merchandise to people who have applied and
-            qualified through our needs-based program.
+            Every donation creates lasting change. Your generosity provides essential resources to qualifying families throughout Phoenix, bringing hope and practical support when it's needed most. Join our community of caring partners today.
           </p>
         </div>
 
         <div className="grid md:grid-cols-1 gap-8 md:gap-12 items-start">
-          <div className="bg-gray-900 rounded-2xl shadow-xl p-5 sm:p-8 border border-gold-600/30 golden-pulse border-accent">
+          <div className="bg-card rounded-2xl shadow-xl p-5 sm:p-8 border border-border">
             <DonationAlert
               message={state.message}
               type={state.success ? 'success' : 'error'}
@@ -181,7 +179,7 @@ export default function DonateSection() {
                     setIsMonthly(checked)
                     setFormData(prev => ({ ...prev, monthlySponsorship: checked }))
                   }}
-                  className="border-gold-500 data-[state=checked]:bg-gold-500 data-[state=checked]:border-gold-400"
+                  className="border-primary data-[state=checked]:bg-primary data-[state=checked]:border-primary"
                 />
                 <label
                   htmlFor="monthly"

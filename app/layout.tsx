@@ -1,11 +1,15 @@
 import type React from "react"
 import type { Metadata, Viewport } from "next"
-import { Inter } from "next/font/google"
+import { Inter, Poppins } from "next/font/google"
 import "./globals.css"
 import Navigation from "@/components/Navigation"
 import { ErrorBoundary } from "@/components/ErrorBoundary"
 
-const inter = Inter({ subsets: ["latin"], display: "swap" })
+const poppins = Poppins({ 
+  subsets: ["latin"], 
+  display: "swap",
+  weight: ["300", "400", "500", "600", "700"]
+})
 
 export const metadata: Metadata = {
   title: "Children of Christ - Nonprofit Donation & Assistance",
@@ -36,7 +40,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.className} bg-background text-foreground min-h-screen flex flex-col`}>
+      <body className={`${poppins.className} bg-background text-foreground min-h-screen flex flex-col`}>
         <ErrorBoundary>
           <Navigation />
           <div className="flex-grow">{children}</div>

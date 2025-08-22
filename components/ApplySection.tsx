@@ -58,16 +58,15 @@ export default function ApplySection() {
         <div className="text-center mb-8 md:mb-12">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 md:mb-6">
             <span className="text-foreground">
-              Apply for Help
+              Request Assistance
             </span>
           </h2>
           <p className="text-base md:text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto mb-6 md:mb-8">
-            If you're in need of assistance, please complete the application below. Submitting this form does not
-            guarantee you will receive items. All distributions are based on need and availability.
+            We're here to help families facing challenging times. Complete our confidential application to be considered for essential goods and resources. Our team carefully reviews each application to ensure support reaches those who need it most.
           </p>
         </div>
 
-        <div className="bg-gray-900 rounded-2xl shadow-xl p-5 sm:p-8 border border-gold-600/30">
+        <div className="bg-card rounded-2xl shadow-xl p-5 sm:p-8 border border-border">
           {state.message && (
             <Alert
               className={`mb-6 ${state.success ? "border-green-500 bg-green-900/20" : "border-red-500 bg-red-900/20"}`}
@@ -99,7 +98,7 @@ export default function ApplySection() {
                     type="text"
                     required
                     disabled={pending}
-                    className={`w-full bg-white border-border text-foreground focus:border-ring focus:ring-ring placeholder:text-gray-500 h-12 text-base ${
+                    className={`w-full bg-white border-2 border-border text-foreground focus:border-primary focus:ring-primary hover:border-primary/60 shadow-sm hover:shadow-md placeholder:text-gray-500 h-12 text-base ${
                       hasFieldError("fullName") ? "border-red-500 focus:border-red-500 focus:ring-red-500" : ""
                     }`}
                   />
@@ -121,7 +120,7 @@ export default function ApplySection() {
                     type="email"
                     required
                     disabled={pending}
-                    className={`w-full bg-white border-border text-foreground focus:border-ring focus:ring-ring placeholder:text-gray-500 h-12 text-base ${
+                    className={`w-full bg-white border-2 border-border text-foreground focus:border-primary focus:ring-primary hover:border-primary/60 shadow-sm hover:shadow-md placeholder:text-gray-500 h-12 text-base ${
                       hasFieldError("email") ? "border-red-500 focus:border-red-500 focus:ring-red-500" : ""
                     }`}
                     inputMode="email"
@@ -144,7 +143,7 @@ export default function ApplySection() {
                     type="tel"
                     required
                     disabled={pending}
-                    className={`w-full bg-white border-border text-foreground focus:border-ring focus:ring-ring placeholder:text-gray-500 h-12 text-base ${
+                    className={`w-full bg-white border-2 border-border text-foreground focus:border-primary focus:ring-primary hover:border-primary/60 shadow-sm hover:shadow-md placeholder:text-gray-500 h-12 text-base ${
                       hasFieldError("phone") ? "border-red-500 focus:border-red-500 focus:ring-red-500" : ""
                     }`}
                     inputMode="tel"
@@ -167,7 +166,7 @@ export default function ApplySection() {
                     type="text"
                     required
                     disabled={pending}
-                    className={`w-full bg-white border-border text-foreground focus:border-ring focus:ring-ring placeholder:text-gray-500 h-12 text-base ${
+                    className={`w-full bg-white border-2 border-border text-foreground focus:border-primary focus:ring-primary hover:border-primary/60 shadow-sm hover:shadow-md placeholder:text-gray-500 h-12 text-base ${
                       hasFieldError("address") ? "border-red-500 focus:border-red-500 focus:ring-red-500" : ""
                     }`}
                   />
@@ -192,7 +191,7 @@ export default function ApplySection() {
                     required
                     min="1"
                     disabled={pending}
-                    className={`w-full bg-white border-border text-foreground placeholder:text-gray-500 h-12 text-base focus:border-ring focus:ring-ring appearance-none rounded-md transition-all autofill:!text-foreground autofill:!bg-white ${
+                    className={`w-full bg-white border-2 border-border text-foreground placeholder:text-gray-500 h-12 text-base focus:border-primary focus:ring-primary hover:border-primary/60 shadow-sm hover:shadow-md appearance-none rounded-md transition-all autofill:!text-foreground autofill:!bg-white ${
                       hasFieldError("adults") ? "border-red-500 focus:border-red-500 focus:ring-red-500" : ""
                     }`}
                     inputMode="numeric"
@@ -216,7 +215,7 @@ export default function ApplySection() {
                     type="number"
                     min="0"
                     disabled={pending}
-                    className={`w-full bg-white border-border text-foreground placeholder:text-gray-500 h-12 text-base focus:border-ring focus:ring-ring appearance-none rounded-md transition-all autofill:!text-foreground autofill:!bg-white ${
+                    className={`w-full bg-white border-2 border-border text-foreground placeholder:text-gray-500 h-12 text-base focus:border-primary focus:ring-primary hover:border-primary/60 shadow-sm hover:shadow-md appearance-none rounded-md transition-all autofill:!text-foreground autofill:!bg-white ${
                       hasFieldError("children") ? "border-red-500 focus:border-red-500 focus:ring-red-500" : ""
                     }`}
                     inputMode="numeric"
@@ -240,7 +239,7 @@ export default function ApplySection() {
                     type="text"
                     placeholder="e.g., 5, 8, 12"
                     disabled={pending}
-                    className={`w-full bg-white border-border text-foreground focus:border-ring focus:ring-ring placeholder:text-gray-500 h-12 text-base ${
+                    className={`w-full bg-white border-2 border-border text-foreground focus:border-primary focus:ring-primary hover:border-primary/60 shadow-sm hover:shadow-md placeholder:text-gray-500 h-12 text-base ${
                       hasFieldError("childrenAges") ? "border-red-500 focus:border-red-500 focus:ring-red-500" : ""
                     }`}
                   />
@@ -262,7 +261,7 @@ export default function ApplySection() {
                     type="text"
                     required
                     disabled={pending}
-                    className={`w-full bg-white border-border text-foreground focus:border-ring focus:ring-ring placeholder:text-gray-500 h-12 text-base ${
+                    className={`w-full bg-white border-2 border-border text-foreground focus:border-primary focus:ring-primary hover:border-primary/60 shadow-sm hover:shadow-md placeholder:text-gray-500 h-12 text-base ${
                       hasFieldError("monthlyIncome") ? "border-red-500 focus:border-red-500 focus:ring-red-500" : ""
                     }`}
                     inputMode="decimal"
@@ -285,7 +284,7 @@ export default function ApplySection() {
                     type="text"
                     required
                     disabled={pending}
-                    className={`w-full bg-white border-border text-foreground focus:border-ring focus:ring-ring placeholder:text-gray-500 h-12 text-base ${
+                    className={`w-full bg-white border-2 border-border text-foreground focus:border-primary focus:ring-primary hover:border-primary/60 shadow-sm hover:shadow-md placeholder:text-gray-500 h-12 text-base ${
                       hasFieldError("incomeSource") ? "border-red-500 focus:border-red-500 focus:ring-red-500" : ""
                     }`}
                   />
@@ -299,12 +298,12 @@ export default function ApplySection() {
               </div>
             </div>
 
-            <div className="space-y-4 bg-gray-800/50 p-4 rounded-lg border border-gold-600/30">
+            <div className="space-y-4 bg-muted/20 p-4 rounded-lg border border-border">
               <Label className="text-foreground font-medium block text-base mb-3">
                 Government Assistance Received? *
               </Label>
               <div className="flex flex-wrap gap-6">
-                <label className={`flex items-center space-x-3 cursor-pointer group ${selectedAssistance === 'yes' ? 'ring-2 ring-gold-400 bg-gold-900/30 shadow-gold-400/30 shadow-lg' : ''}`}>
+                <label className={`flex items-center space-x-3 cursor-pointer group ${selectedAssistance === 'yes' ? 'ring-2 ring-primary bg-primary/10 shadow-primary/30 shadow-lg' : ''}`}>
                   <input
                     type="radio"
                     name="governmentAssistance"
@@ -313,11 +312,11 @@ export default function ApplySection() {
                     disabled={pending}
                     checked={selectedAssistance === 'yes'}
                     onChange={handleAssistanceChange}
-                    className="h-6 w-6 border-2 border-gold-500 focus:ring-2 focus:ring-gold-400 transition-all accent-gold-500 hover:scale-110 bg-white checked:bg-gold-500 checked:border-gold-400 checked:shadow-gold-400/50 checked:shadow-lg"
+                    className="h-6 w-6 border-2 border-primary focus:ring-2 focus:ring-ring transition-all accent-primary hover:scale-110 bg-background checked:bg-primary checked:border-primary checked:shadow-primary/50 checked:shadow-lg"
                   />
                   <span className="text-muted-foreground text-base select-none">Yes</span>
                 </label>
-                <label className={`flex items-center space-x-3 cursor-pointer group ${selectedAssistance === 'no' ? 'ring-2 ring-gold-400 bg-gold-900/30 shadow-gold-400/30 shadow-lg' : ''}`}>
+                <label className={`flex items-center space-x-3 cursor-pointer group ${selectedAssistance === 'no' ? 'ring-2 ring-primary bg-primary/10 shadow-primary/30 shadow-lg' : ''}`}>
                   <input
                     type="radio"
                     name="governmentAssistance"
@@ -326,7 +325,7 @@ export default function ApplySection() {
                     disabled={pending}
                     checked={selectedAssistance === 'no'}
                     onChange={handleAssistanceChange}
-                    className="h-6 w-6 border-2 border-gold-500 focus:ring-2 focus:ring-gold-400 transition-all accent-gold-500 hover:scale-110 bg-white checked:bg-gold-500 checked:border-gold-400 checked:shadow-gold-400/50 checked:shadow-lg"
+                    className="h-6 w-6 border-2 border-primary focus:ring-2 focus:ring-ring transition-all accent-primary hover:scale-110 bg-background checked:bg-primary checked:border-primary checked:shadow-primary/50 checked:shadow-lg"
                   />
                   <span className="text-muted-foreground text-base select-none">No</span>
                 </label>
@@ -350,7 +349,7 @@ export default function ApplySection() {
                   required
                   rows={4}
                   disabled={pending}
-                  className={`w-full bg-white border-border text-foreground placeholder:text-gray-500 text-base focus:border-ring focus:ring-ring autofill:!text-foreground autofill:!bg-white ${
+                  className={`w-full bg-white border-2 border-border text-foreground placeholder:text-gray-500 text-base focus:border-primary focus:ring-primary hover:border-primary/60 shadow-sm hover:shadow-md autofill:!text-foreground autofill:!bg-white ${
                     hasFieldError("needDescription") ? "border-red-500 focus:border-red-500 focus:ring-red-500" : ""
                   }`}
                   placeholder="Please describe your current situation and specific needs..."
@@ -374,7 +373,7 @@ export default function ApplySection() {
                   required
                   rows={3}
                   disabled={pending}
-                  className={`w-full bg-white border-border text-foreground placeholder:text-gray-500 text-base focus:border-ring focus:ring-ring autofill:!text-foreground autofill:!bg-white ${
+                  className={`w-full bg-white border-2 border-border text-foreground placeholder:text-gray-500 text-base focus:border-primary focus:ring-primary hover:border-primary/60 shadow-sm hover:shadow-md autofill:!text-foreground autofill:!bg-white ${
                     hasFieldError("intendedUse") ? "border-red-500 focus:border-red-500 focus:ring-red-500" : ""
                   }`}
                   placeholder="How will you use the items you receive?"

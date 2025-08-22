@@ -41,10 +41,10 @@ export const SponsorshipTier = React.memo(({
         checked={selected}
         onChange={onChange}
         className={cn(
-          "h-6 w-6 border-2 border-gold-500 focus:ring-2 focus:ring-gold-400",
-          "transition-all accent-gold-500 hover:scale-110 bg-white",
-          "checked:bg-gold-500 checked:border-gold-400",
-          "checked:shadow-gold-400/50 checked:shadow-lg",
+          "h-6 w-6 border-2 border-primary focus:ring-2 focus:ring-ring",
+          "transition-all accent-primary hover:scale-110 bg-background",
+          "checked:bg-primary checked:border-primary",
+          "checked:shadow-primary/50 checked:shadow-lg",
           "disabled:opacity-50 disabled:cursor-not-allowed"
         )}
       />
@@ -55,7 +55,7 @@ export const SponsorshipTier = React.memo(({
         >
           {label}
         </Label>
-        <p className="text-sm text-gray-400 mt-1">
+        <p className="text-sm text-muted-foreground mt-1">
           {description}
         </p>
       </div>

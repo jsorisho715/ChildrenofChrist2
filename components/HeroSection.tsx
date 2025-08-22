@@ -5,7 +5,7 @@ import { ChevronDown } from "lucide-react"
 
 export default function HeroSection() {
   return (
-    <section className="relative min-h-screen flex flex-col items-center justify-center bg-background pt-16 md:pt-20 pb-16">
+    <section className="relative min-h-[70vh] flex flex-col items-center justify-center bg-background pt-16 md:pt-20 pb-8">
       {/* Subtle background gradient */}
       <div className="absolute inset-0 bg-gradient-to-b from-background via-background to-muted/20" />
 
@@ -15,8 +15,8 @@ export default function HeroSection() {
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-foreground text-center">
             Children of Christ
           </h1>
-          <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground font-medium max-w-2xl mx-auto text-center">
-            Everyone is a child of Christ. Our mission is to use the resources available to us—gifts, donations, time, and faith—to serve our neighbors and uplift our community in the spirit of Christ's love.
+          <p className="text-lg sm:text-xl md:text-2xl text-muted-foreground font-medium max-w-3xl mx-auto text-center">
+            Transforming lives through faith, compassion, and community support. Join us in making a meaningful impact for families in need across Phoenix, Arizona.
           </p>
           <div className="text-sm md:text-base text-muted-foreground bg-muted rounded-lg px-4 sm:px-6 py-2 sm:py-3 inline-block">
             <p>501(c)(3) nonprofit • EIN: 99-2902695 • All donations are tax-deductible</p>

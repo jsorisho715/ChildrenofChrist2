@@ -20,7 +20,7 @@ export default function KidTiles() {
   ]
 
   return (
-    <section className="py-16 bg-background">
+    <section className="py-8 bg-background">
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
           {tiles.map((tile, index) => (

@@ -216,7 +216,7 @@ select {
 }
 
 button:hover, .btn:hover {
-  @apply bg-gradient-to-r from-gold-500 to-gold-700 border-accent shadow-lg;
+  @apply bg-primary/90 border-primary shadow-lg;
 }
 
 .border-accent {

@@ -5,18 +5,18 @@ import { ArrowLeft } from "lucide-react"
 
 export default function DiagnosticsPage() {
   return (
-    <div className="min-h-screen bg-black py-16">
+    <div className="min-h-screen bg-background py-16">
       <div className="container mx-auto px-4">
         <div className="text-center mb-8">
           <h1 className="text-4xl md:text-5xl font-bold mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-gold-600">
+            <span className="text-foreground">
               System Diagnostics
             </span>
           </h1>
-          <p className="text-lg text-gold-200 leading-relaxed max-w-3xl mx-auto mb-6">
+          <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl mx-auto mb-6">
             Comprehensive system health check and troubleshooting tools for the Children of Christ website.
           </p>
-          <Button asChild variant="outline" className="border-gold-500 text-gold-400 hover:bg-gold-900/20">
+          <Button asChild variant="outline" className="border-primary text-primary hover:bg-primary/10">
             <Link href="/">
               <ArrowLeft className="w-4 h-4 mr-2" />
               Back to Home
@@ -27,11 +27,11 @@ export default function DiagnosticsPage() {
         <DiagnosticPanel />
 
         <div className="mt-8 max-w-4xl mx-auto">
-          <div className="bg-gray-900 rounded-2xl p-8 border border-gold-600/30">
-            <h2 className="text-2xl font-bold text-gold-300 mb-6">Common Issues and Solutions</h2>
-            <div className="space-y-6 text-gold-200">
+          <div className="bg-card rounded-2xl p-8 border border-border shadow-lg">
+            <h2 className="text-2xl font-bold text-foreground mb-6">Common Issues and Solutions</h2>
+            <div className="space-y-6 text-muted-foreground">
               <div>
-                <h3 className="text-lg font-semibold text-gold-400 mb-3">Environment Variables Not Loading</h3>
+                <h3 className="text-lg font-semibold text-foreground mb-3">Environment Variables Not Loading</h3>
                 <ul className="list-disc list-inside space-y-1 ml-4 text-sm">
                   <li>Ensure .env.local is in the project root directory (not in app/ folder)</li>
                   <li>Restart your development server after making changes</li>
@@ -41,7 +41,7 @@ export default function DiagnosticsPage() {
               </div>
 
               <div>
-                <h3 className="text-lg font-semibold text-gold-400 mb-3">Google Sheets Integration Failing</h3>
+                <h3 className="text-lg font-semibold text-foreground mb-3">Google Sheets Integration Failing</h3>
                 <ul className="list-disc list-inside space-y-1 ml-4 text-sm">
                   <li>Share your spreadsheet with the service account email</li>
                   <li>Give the service account "Editor" permissions</li>
@@ -51,7 +51,7 @@ export default function DiagnosticsPage() {
               </div>
 
               <div>
-                <h3 className="text-lg font-semibold text-gold-400 mb-3">Preview/Build Failures</h3>
+                <h3 className="text-lg font-semibold text-foreground mb-3">Preview/Build Failures</h3>
                 <ul className="list-disc list-inside space-y-1 ml-4 text-sm">
                   <li>Run `npm run build` locally to identify build errors</li>
                   <li>Check Vercel deployment logs for specific error messages</li>
