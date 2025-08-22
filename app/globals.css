@@ -1,0 +1,228 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 219 83% 34%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14.3% 95.9%;
+    --secondary-foreground: 220.9 39.3% 11%;
+    --muted: 220 14.3% 95.9%;
+    --muted-foreground: 215 25% 27%;
+    --accent: 45 93% 47%;
+    --accent-foreground: 220 9% 46%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 219 83% 34%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 224 76% 48%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14.3% 95.9%;
+    --secondary-foreground: 220.9 39.3% 11%;
+    --muted: 220 14.3% 95.9%;
+    --muted-foreground: 220 8.9% 46.1%;
+    --accent: 42 87% 55%;
+    --accent-foreground: 222.2 84% 4.9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 224 76% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body, main {
+    @apply bg-background text-foreground;
+  }
+
+  /* Form input styling */
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="number"],
+  input[type="password"],
+  textarea,
+  select {
+    @apply bg-white text-gray-900;
+  }
+
+  /* Placeholder text styling */
+  input::placeholder,
+  textarea::placeholder {
+    @apply text-gray-500;
+  }
+
+  /* Focus states */
+  input:focus,
+  textarea:focus,
+  select:focus {
+    @apply outline-none ring-2 ring-accent;
+  }
+
+  /* Improved tap target sizes for mobile */
+  button,
+  a,
+  input[type="checkbox"],
+  input[type="radio"] {
+    @apply min-h-[44px] min-w-[44px];
+  }
+
+  /* Better form element focus states for mobile */
+  input:focus,
+  textarea:focus,
+  select:focus,
+  button:focus,
+  a:focus {
+    @apply outline-none ring-2 ring-accent;
+  }
+
+  /* Improved text readability */
+  p,
+  li,
+  label,
+  input,
+  textarea,
+  select {
+    @apply text-base leading-relaxed;
+  }
+
+  /* Prevent text from being too small on mobile */
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+}
+
+/* Custom animations for spiritual elements */
+@keyframes divine-glow {
+  0%,
+  100% {
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.8), 0 0 30px rgba(255, 215, 0, 0.6);
+  }
+}
+
+.divine-glow {
+  animation: divine-glow 3s ease-in-out infinite;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus styles for accessibility */
+.focus\:ring-yellow-500:focus {
+  --tw-ring-color: rgb(234 179 8);
+}
+
+.focus\:border-yellow-500:focus {
+  --tw-border-opacity: 1;
+  border-color: rgb(234 179 8);
+}
+
+@keyframes golden-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(251, 191, 36, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(251, 191, 36, 0.6), 0 0 60px rgba(251, 191, 36, 0.4);
+  }
+}
+
+.golden-pulse {
+  animation: golden-pulse 3s ease-in-out infinite;
+}
+
+@keyframes golden-shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.golden-shimmer {
+  background: linear-gradient(90deg, transparent, rgba(251, 191, 36, 0.4), transparent);
+  background-size: 200% 100%;
+  animation: golden-shimmer 2s infinite;
+}
+
+/* Mobile optimization */
+@media (max-width: 640px) {
+  .golden-pulse {
+    animation: none; /* Disable animations on mobile for better performance */
+  }
+
+  /* Improve touch targets */
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    @apply py-3;
+  }
+
+  /* Prevent text from being too small */
+  html {
+    font-size: 16px;
+  }
+}
+
+/* Prevent content from being hidden under fixed header */
+section {
+  @apply pt-16;
+}
+
+/* Improve form element accessibility */
+input,
+textarea,
+select {
+  @apply appearance-none;
+}
+
+/* Prevent zoom on input focus on iOS */
+@supports (-webkit-touch-callout: none) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+button:hover, .btn:hover {
+  @apply bg-gradient-to-r from-gold-500 to-gold-700 border-accent shadow-lg;
+}
+
+.border-accent {
+  border-color: hsl(var(--accent));
+}
+
+.heading-accent {
+  color: hsl(var(--accent));
+}

@@ -1,0 +1,47 @@
+import type React from "react"
+import type { Metadata, Viewport } from "next"
+import { Inter } from "next/font/google"
+import "./globals.css"
+import Navigation from "@/components/Navigation"
+import { ErrorBoundary } from "@/components/ErrorBoundary"
+
+const inter = Inter({ subsets: ["latin"], display: "swap" })
+
+export const metadata: Metadata = {
+  title: "Children of Christ - Nonprofit Donation & Assistance",
+  description:
+    "Children of Christ is a 501(c)(3) nonprofit organization helping families in need. Donate or apply for assistance through our needs-based program in Phoenix, Arizona.",
+  keywords: "nonprofit, donation, assistance, Phoenix Arizona, 501c3, charity, families in need, tax deductible",
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
+  openGraph: {
+    title: "Children of Christ - Helping Families in Need",
+    description: "Supporting families through donations and assistance programs. All donations are tax-deductible.",
+    type: "website",
+    images: [],
+  },
+}
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+  userScalable: true,
+  themeColor: "#000000",
+}
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
+  return (
+    <html lang="en" className="scroll-smooth">
+      <body className={`${inter.className} bg-background text-foreground min-h-screen flex flex-col`}>
+        <ErrorBoundary>
+          <Navigation />
+          <div className="flex-grow">{children}</div>
+        </ErrorBoundary>
+      </body>
+    </html>
+  )
+}
